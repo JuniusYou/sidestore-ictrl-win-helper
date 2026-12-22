@@ -15,7 +15,16 @@
   - [OpenMinis/iCTRL](https://github.com/OpenMinis/iCTRL) `v1.98.16`（`iCTRL.ipa` + `iCTRLUITests-Runner.ipa`）
   - `pymobiledevice3` `11.80.1`（Python 3.11）
 
-> 本仓库不二次分发第三方 `.ipa` 安装包，也不包含任何个人配对文件，请从上方开源项目原址下载对应版本。
+> 本仓库不直接托管第三方 `.ipa` 安装包，也不包含任何个人配对文件，请从上方开源项目原址下载对应版本。
+
+## 国内同版本备用镜像（百度网盘）
+
+如果国内环境无法顺畅下载 GitHub Releases，可以直接取这份实测同版本备用包（`SideStore_iCTRL_Windows备用包_iOS27实测版.zip`，约 47 MB，内含 `AppleMobileDeviceSupport64.msi`、`iloader-windows-x64.exe`、`iCTRL.ipa`、`iCTRLUITests-Runner.ipa`、本仓库脚本与 `SideStore.conf`，附 `使用说明与SHA256校验.txt`，不含任何个人 `.plist` 配对文件）：
+
+- 链接：https://pan.baidu.com/s/1Wn9HgCrolIh7vGtgkDm0LQ?pwd=37x3
+- 提取码：`37x3`
+
+> 所有二进制安装包均来自上游官方发布页原包，未做任何修改；脚本与排查表以本仓库最新版本为准。
 
 ## `helper.py` 解决哪三个具体问题
 
