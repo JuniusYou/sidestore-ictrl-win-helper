@@ -1,0 +1,18 @@
+# Never commit iPhone pairing files, certificates, keys, or third-party IPAs
+*.plist
+*.mobiledevicepairing
+*.pem
+*.key
+*.p12
+*.ipa
+*.exe
+*.msi
+*.zip
+
+# Python & OS artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+Thumbs.db
